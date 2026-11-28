@@ -30,6 +30,23 @@
   "owner_victim": "Kopacz Ognia"
  },
  {
+  "date": "2026-11-28 15:01",
+  "victim": "Drugi w Kulach",
+  "vlevel": 7,
+  "killers": [
+   [
+    "Venter",
+    62
+   ],
+   [
+    "Special",
+    6
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Kanrak"
+ },
+ {
   "date": "2026-11-28 15:00",
   "victim": "Losos Saint",
   "vlevel": 39,
@@ -62,6 +79,21 @@
   ],
   "tracked_killers": [],
   "owner_victim": "Kanrak"
+ },
+ {
+  "date": "2026-11-28 15:00",
+  "victim": "Parafal",
+  "vlevel": 14,
+  "killers": [
+   [
+    "Turrican",
+    86
+   ]
+  ],
+  "tracked_killers": [
+   "Turrican"
+  ],
+  "owner_victim": null
  },
  {
   "date": "2026-11-28 14:59",
@@ -124,6 +156,19 @@
   "owner_victim": "Wariat Av"
  },
  {
+  "date": "2026-11-28 14:57",
+  "victim": "Ba'boshka",
+  "vlevel": 14,
+  "killers": [
+   [
+    "Kim Jong",
+    97
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Konga Smash"
+ },
+ {
   "date": "2026-11-28 14:53",
   "victim": "Optachloser",
   "vlevel": 79,
@@ -159,6 +204,21 @@
   "owner_victim": null
  },
  {
+  "date": "2026-11-28 14:50",
+  "victim": "Parafal",
+  "vlevel": 15,
+  "killers": [
+   [
+    "Bone",
+    55
+   ]
+  ],
+  "tracked_killers": [
+   "Bone"
+  ],
+  "owner_victim": null
+ },
+ {
   "date": "2026-11-28 14:49",
   "victim": "Sir Zawalisty Knight",
   "vlevel": 31,
@@ -170,6 +230,23 @@
   ],
   "tracked_killers": [],
   "owner_victim": "Kopacz Ognia"
+ },
+ {
+  "date": "2026-11-28 14:48",
+  "victim": "Ba'boshka",
+  "vlevel": 15,
+  "killers": [
+   [
+    "Optachloser",
+    79
+   ],
+   [
+    "Memphiz",
+    112
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Konga Smash"
  },
  {
   "date": "2026-11-28 14:46",
@@ -225,6 +302,52 @@
    "Zlodziej Kobiet"
   ],
   "owner_victim": null
+ },
+ {
+  "date": "2026-11-28 14:40",
+  "victim": "Parafal",
+  "vlevel": 15,
+  "killers": [
+   [
+    "Turrican",
+    86
+   ],
+   [
+    "Losos Saint",
+    39
+   ]
+  ],
+  "tracked_killers": [
+   "Turrican",
+   "Losos Saint"
+  ],
+  "owner_victim": null
+ },
+ {
+  "date": "2026-11-28 14:39",
+  "victim": "Ba'boshka",
+  "vlevel": 15,
+  "killers": [
+   [
+    "Galen Man",
+    42
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Konga Smash"
+ },
+ {
+  "date": "2026-11-28 14:32",
+  "victim": "Drugi w Kulach",
+  "vlevel": 8,
+  "killers": [
+   [
+    "Lord-Xoroba",
+    100
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Kanrak"
  },
  {
   "date": "2026-11-28 14:29",
