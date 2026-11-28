@@ -1,5 +1,56 @@
 [
  {
+  "date": "2026-11-28 15:01",
+  "victim": "Walp",
+  "vlevel": 43,
+  "killers": [
+   [
+    "Lord-Xoroba",
+    100
+   ],
+   [
+    "Abahawas",
+    90
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Akarat Zakarum"
+ },
+ {
+  "date": "2026-11-28 15:00",
+  "victim": "Losos Saint",
+  "vlevel": 39,
+  "killers": [
+   [
+    "Lord-Xoroba",
+    100
+   ],
+   [
+    "Abahawas",
+    90
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Losos Saint"
+ },
+ {
+  "date": "2026-11-28 15:00",
+  "victim": "Kanrak",
+  "vlevel": 55,
+  "killers": [
+   [
+    "Quantumleap",
+    88
+   ],
+   [
+    "Pallyn",
+    76
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Kanrak"
+ },
+ {
   "date": "2026-11-28 14:59",
   "victim": "Bone",
   "vlevel": 54,
@@ -39,6 +90,46 @@
   ],
   "tracked_killers": [
    "Sir Zawalisty Knight"
+  ],
+  "owner_victim": null
+ },
+ {
+  "date": "2026-11-28 14:44",
+  "victim": "Galen Man",
+  "vlevel": 42,
+  "killers": [
+   [
+    "Walp",
+    43
+   ],
+   [
+    "Zlodziej Kobiet",
+    35
+   ]
+  ],
+  "tracked_killers": [
+   "Walp",
+   "Zlodziej Kobiet"
+  ],
+  "owner_victim": null
+ },
+ {
+  "date": "2026-11-28 14:43",
+  "victim": "Skythalos",
+  "vlevel": 50,
+  "killers": [
+   [
+    "Kanrak",
+    55
+   ],
+   [
+    "Zlodziej Kobiet",
+    35
+   ]
+  ],
+  "tracked_killers": [
+   "Kanrak",
+   "Zlodziej Kobiet"
   ],
   "owner_victim": null
  },
