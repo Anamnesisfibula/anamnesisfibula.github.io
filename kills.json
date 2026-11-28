@@ -1,5 +1,18 @@
 [
  {
+  "date": "2026-11-28 15:27",
+  "victim": "Kurier",
+  "vlevel": 39,
+  "killers": [
+   [
+    "Kim Jong",
+    97
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Kurier"
+ },
+ {
   "date": "2026-11-28 15:01",
   "victim": "Walp",
   "vlevel": 43,
@@ -107,6 +120,19 @@
    "Turrican"
   ],
   "owner_victim": null
+ },
+ {
+  "date": "2026-11-28 15:00",
+  "victim": "Kurier",
+  "vlevel": 40,
+  "killers": [
+   [
+    "Lord-Xoroba",
+    100
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Kurier"
  },
  {
   "date": "2026-11-28 14:59",
