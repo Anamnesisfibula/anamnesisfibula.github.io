@@ -47,6 +47,19 @@
   "owner_victim": "Kanrak"
  },
  {
+  "date": "2026-11-28 15:01",
+  "victim": "Seryjny Morderca",
+  "vlevel": 11,
+  "killers": [
+   [
+    "Pallyn",
+    76
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Koirr"
+ },
+ {
   "date": "2026-11-28 15:00",
   "victim": "Losos Saint",
   "vlevel": 39,
@@ -472,6 +485,19 @@
   ],
   "tracked_killers": [],
   "owner_victim": "Koirr"
+ },
+ {
+  "date": "2026-11-28 14:36",
+  "victim": "Monkeyinme",
+  "vlevel": 14,
+  "killers": [
+   [
+    "Galen Man",
+    42
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Bone"
  },
  {
   "date": "2026-11-28 14:32",
