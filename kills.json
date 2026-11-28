@@ -1,5 +1,18 @@
 [
  {
+  "date": "2026-11-28 12:16",
+  "victim": "Neravin",
+  "vlevel": 13,
+  "killers": [
+   [
+    "Dr. Pepper",
+    19
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Lyzask"
+ },
+ {
   "date": "2026-11-28 12:11",
   "victim": "Neravin",
   "vlevel": 14,
