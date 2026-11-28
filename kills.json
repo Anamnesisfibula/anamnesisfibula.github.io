@@ -17,6 +17,19 @@
   "owner_victim": "Akarat Zakarum"
  },
  {
+  "date": "2026-11-28 15:01",
+  "victim": "Pierogi Ruskie",
+  "vlevel": 20,
+  "killers": [
+   [
+    "Pallyn",
+    76
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Kopacz Ognia"
+ },
+ {
   "date": "2026-11-28 15:00",
   "victim": "Losos Saint",
   "vlevel": 39,
@@ -64,6 +77,53 @@
   "owner_victim": "Bone"
  },
  {
+  "date": "2026-11-28 14:59",
+  "victim": "Don Oyche",
+  "vlevel": 20,
+  "killers": [
+   [
+    "Lord-Xoroba",
+    100
+   ],
+   [
+    "Parafal",
+    14
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Has Midre"
+ },
+ {
+  "date": "2026-11-28 14:58",
+  "victim": "Pierogi Ruskie",
+  "vlevel": 20,
+  "killers": [
+   [
+    "Lord-Xoroba",
+    100
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Kopacz Ognia"
+ },
+ {
+  "date": "2026-11-28 14:57",
+  "victim": "Szpony Pazurow Bestii",
+  "vlevel": 22,
+  "killers": [
+   [
+    "Og Snake",
+    39
+   ],
+   [
+    "Sinister Blitz",
+    null
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Wariat Av"
+ },
+ {
   "date": "2026-11-28 14:53",
   "victim": "Optachloser",
   "vlevel": 79,
@@ -77,6 +137,39 @@
    "Turrican"
   ],
   "owner_victim": null
+ },
+ {
+  "date": "2026-11-28 14:50",
+  "victim": "Quick Ben",
+  "vlevel": 30,
+  "killers": [
+   [
+    "Kurier",
+    40
+   ],
+   [
+    "Turrican",
+    86
+   ]
+  ],
+  "tracked_killers": [
+   "Kurier",
+   "Turrican"
+  ],
+  "owner_victim": null
+ },
+ {
+  "date": "2026-11-28 14:49",
+  "victim": "Sir Zawalisty Knight",
+  "vlevel": 31,
+  "killers": [
+   [
+    "Memphiz",
+    112
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Kopacz Ognia"
  },
  {
   "date": "2026-11-28 14:46",
@@ -149,6 +242,19 @@
   ],
   "tracked_killers": [],
   "owner_victim": "Bone"
+ },
+ {
+  "date": "2026-11-28 13:47",
+  "victim": "Pierogi Ruskie",
+  "vlevel": 21,
+  "killers": [
+   [
+    "Og Snake",
+    39
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Kopacz Ognia"
  },
  {
   "date": "2026-11-28 12:16",
