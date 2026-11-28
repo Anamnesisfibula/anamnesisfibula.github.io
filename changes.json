@@ -925,5 +925,37 @@
   "owner": "Venator",
   "via": "reported by admin",
   "score": "-"
+ },
+ {
+  "date": "2026-11-29",
+  "type": "new_alt",
+  "name": "Orinoko",
+  "owner": "Melepeta",
+  "via": "reported by admin (fought us 2026-11-28)",
+  "score": "-"
+ },
+ {
+  "date": "2026-11-29",
+  "type": "new_alt",
+  "name": "Pusia",
+  "owner": "Pie",
+  "via": "reported by admin (fought us 2026-11-28)",
+  "score": "-"
+ },
+ {
+  "date": "2026-11-29",
+  "type": "new_alt",
+  "name": "Scalabrine",
+  "owner": "Tharg",
+  "via": "reported by admin (fought us 2026-11-28)",
+  "score": "-"
+ },
+ {
+  "date": "2026-11-29",
+  "type": "new_alt",
+  "name": "Glizdus",
+  "owner": "Glizdor",
+  "via": "reported by admin (fought us 2026-11-28)",
+  "score": "-"
  }
 ]

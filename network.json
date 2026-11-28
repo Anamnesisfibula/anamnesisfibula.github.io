@@ -1441,6 +1441,34 @@
    "l": 1,
    "v": "Sorcerer",
    "ls": "2026-11-27 16:56"
+  },
+  "Orinoko": {
+   "g": "X",
+   "r": "",
+   "l": 8,
+   "v": "Sorcerer",
+   "ls": "2026-11-28 23:45"
+  },
+  "Pusia": {
+   "g": "X",
+   "r": "",
+   "l": 2,
+   "v": "Druid",
+   "ls": "2026-11-28 23:34"
+  },
+  "Scalabrine": {
+   "g": "X",
+   "r": "",
+   "l": 1,
+   "v": "Druid",
+   "ls": "2026-11-28 23:04"
+  },
+  "Glizdus": {
+   "g": "X",
+   "r": "",
+   "l": 1,
+   "v": "Sorcerer",
+   "ls": "2026-11-25 20:22"
   }
  },
  "clusters": [
@@ -1803,6 +1831,12 @@
      "m",
      "reported by admin",
      "2026-11-27"
+    ],
+    [
+     "Scalabrine",
+     "m",
+     "reported by admin: fought us 2026-11-28; owner guess: 3 handovers with Endurion",
+     "2026-11-29"
     ]
    ]
   ],
@@ -2052,6 +2086,12 @@
      "m",
      "reported by admin",
      "2026-11-27"
+    ],
+    [
+     "Glizdus",
+     "m",
+     "reported by admin: fought us 2026-11-28; owner guess: Glizd- name, handovers with Glizda/Glizdek",
+     "2026-11-29"
     ]
    ]
   ],
@@ -2150,6 +2190,12 @@
      "m",
      "reported by admin",
      "2026-11-27"
+    ],
+    [
+     "Orinoko",
+     "m",
+     "reported by admin: fought us 2026-11-28; owner guess: scanner Melepeta score 7, 2 handovers",
+     "2026-11-29"
     ]
    ]
   ],
@@ -2437,6 +2483,12 @@
      "m",
      "reported by admin (other tracker: same owner as Pie)",
      "2026-11-27"
+    ],
+    [
+     "Pusia",
+     "m",
+     "reported by admin: fought us 2026-11-28; owner guess: 3 handovers with Mobilne Krematorium",
+     "2026-11-29"
     ]
    ]
   ],

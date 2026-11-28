@@ -25,29 +25,5 @@
   "owner": "Domino",
   "since": "2026-11-28",
   "note": "added by hand (Magnus): no scanner match; own scanner: 3 exact handovers with Night Stalker but 159 min online together; identical session with Energy Field Master 2026-11-27 17:41-17:56 (plays with Domino's chars, maybe second client)"
- },
- {
-  "name": "Orinoko",
-  "owner": "Melepeta",
-  "since": "2026-11-29",
-  "note": "died in the big fight 2026-11-28 14:28-15:09 (deaths list) on the enemy side; added by hand (Magnus); died 5 times; opentibia scanner: Melepeta score 7; own scanner: 2 exact handovers with Melepeta"
- },
- {
-  "name": "Pusia",
-  "owner": "Pie",
-  "since": "2026-11-29",
-  "note": "died in the big fight 2026-11-28 14:28-15:09 (deaths list) on the enemy side; added by hand (Magnus); died 4 times; no scanner match; own scanner: 3 exact handovers with Mobilne Krematorium (Pie) on 2 days"
- },
- {
-  "name": "Scalabrine",
-  "owner": "Tharg",
-  "since": "2026-11-29",
-  "note": "died in the big fight 2026-11-28 14:28-15:09 (deaths list) on the enemy side; added by hand (Magnus); died 2 times; no strong scanner match; own scanner: 3 exact handovers with Endurion (Tharg), all on 2026-11-28 (Endurion out 22:49, Scalabrine in 22:49)"
- },
- {
-  "name": "Glizdus",
-  "owner": "Glizdor",
-  "since": "2026-11-29",
-  "note": "died in the big fight 2026-11-28 14:28-15:09 (deaths list) on the enemy side; added by hand (Magnus); name fits the Glizd- cluster; no scanner match; own scanner: 1 handover each with Glizda and Glizdek"
  }
 ]
