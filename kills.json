@@ -126,6 +126,19 @@
   "owner_victim": "Has Midre"
  },
  {
+  "date": "2026-11-28 14:59",
+  "victim": "Endurion",
+  "vlevel": 19,
+  "killers": [
+   [
+    "Quantumleap",
+    88
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Tharg"
+ },
+ {
   "date": "2026-11-28 14:58",
   "victim": "Pierogi Ruskie",
   "vlevel": 20,
@@ -167,6 +180,23 @@
   ],
   "tracked_killers": [],
   "owner_victim": "Konga Smash"
+ },
+ {
+  "date": "2026-11-28 14:57",
+  "victim": "Doctor Scalpel",
+  "vlevel": 12,
+  "killers": [
+   [
+    "Kim Jong",
+    97
+   ],
+   [
+    "Parafal",
+    14
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Wariat Av"
  },
  {
   "date": "2026-11-28 14:53",
@@ -219,6 +249,19 @@
   "owner_victim": null
  },
  {
+  "date": "2026-11-28 14:50",
+  "victim": "Mroczny Maker",
+  "vlevel": 9,
+  "killers": [
+   [
+    "Lord-Xoroba",
+    100
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Koirr"
+ },
+ {
   "date": "2026-11-28 14:49",
   "victim": "Sir Zawalisty Knight",
   "vlevel": 31,
@@ -264,6 +307,23 @@
   "owner_victim": null
  },
  {
+  "date": "2026-11-28 14:45",
+  "victim": "Endurion",
+  "vlevel": 20,
+  "killers": [
+   [
+    "Lord-Xoroba",
+    100
+   ],
+   [
+    "Abahawas",
+    90
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Tharg"
+ },
+ {
   "date": "2026-11-28 14:44",
   "victim": "Galen Man",
   "vlevel": 42,
@@ -282,6 +342,19 @@
    "Zlodziej Kobiet"
   ],
   "owner_victim": null
+ },
+ {
+  "date": "2026-11-28 14:44",
+  "victim": "Mroczny Maker",
+  "vlevel": 9,
+  "killers": [
+   [
+    "Pallyn",
+    76
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Koirr"
  },
  {
   "date": "2026-11-28 14:43",
@@ -335,6 +408,19 @@
   ],
   "tracked_killers": [],
   "owner_victim": "Konga Smash"
+ },
+ {
+  "date": "2026-11-28 14:37",
+  "victim": "Mroczny Maker",
+  "vlevel": 10,
+  "killers": [
+   [
+    "Galen Man",
+    42
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Koirr"
  },
  {
   "date": "2026-11-28 14:32",
