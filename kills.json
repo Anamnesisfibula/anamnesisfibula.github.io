@@ -1,5 +1,22 @@
 [
  {
+  "date": "2026-11-28 12:11",
+  "victim": "Neravin",
+  "vlevel": 14,
+  "killers": [
+   [
+    "Focaccia",
+    33
+   ],
+   [
+    "Zarken",
+    11
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Lyzask"
+ },
+ {
   "date": "2026-11-28 07:25",
   "victim": "Diva",
   "vlevel": 29,
