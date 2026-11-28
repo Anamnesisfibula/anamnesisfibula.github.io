@@ -1,5 +1,33 @@
 [
  {
+  "date": "2026-11-28 14:59",
+  "victim": "Bone",
+  "vlevel": 54,
+  "killers": [
+   [
+    "Lord-Xoroba",
+    100
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Bone"
+ },
+ {
+  "date": "2026-11-28 14:53",
+  "victim": "Optachloser",
+  "vlevel": 79,
+  "killers": [
+   [
+    "Turrican",
+    86
+   ]
+  ],
+  "tracked_killers": [
+   "Turrican"
+  ],
+  "owner_victim": null
+ },
+ {
   "date": "2026-11-28 14:46",
   "victim": "Abu Qutayba",
   "vlevel": 8,
@@ -13,6 +41,23 @@
    "Sir Zawalisty Knight"
   ],
   "owner_victim": null
+ },
+ {
+  "date": "2026-11-28 14:29",
+  "victim": "Bone",
+  "vlevel": 55,
+  "killers": [
+   [
+    "Galen Man",
+    42
+   ],
+   [
+    "Membrana",
+    64
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Bone"
  },
  {
   "date": "2026-11-28 12:16",
