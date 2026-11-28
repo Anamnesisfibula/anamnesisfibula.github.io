@@ -1,5 +1,18 @@
 [
  {
+  "date": "2026-11-28 07:25",
+  "victim": "Diva",
+  "vlevel": 29,
+  "killers": [
+   [
+    "Yodus",
+    null
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Ell"
+ },
+ {
   "date": "2026-11-28 03:48",
   "victim": "Rorz",
   "vlevel": 36,
