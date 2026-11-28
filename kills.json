@@ -13,6 +13,51 @@
   "owner_victim": "Kurier"
  },
  {
+  "date": "2026-11-28 15:07",
+  "victim": "Staps",
+  "vlevel": 15,
+  "killers": [
+   [
+    "Pusia",
+    null
+   ]
+  ],
+  "tracked_killers": [
+   "Pusia"
+  ],
+  "owner_victim": null
+ },
+ {
+  "date": "2026-11-28 15:02",
+  "victim": "Pusia",
+  "vlevel": 7,
+  "killers": [
+   [
+    "Special",
+    6
+   ],
+   [
+    "a field item",
+    null
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Pie"
+ },
+ {
+  "date": "2026-11-28 15:02",
+  "victim": "Orinoko",
+  "vlevel": 6,
+  "killers": [
+   [
+    "Quantumleap",
+    88
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Melepeta"
+ },
+ {
   "date": "2026-11-28 15:01",
   "victim": "Walp",
   "vlevel": 43,
@@ -71,6 +116,32 @@
   ],
   "tracked_killers": [],
   "owner_victim": "Koirr"
+ },
+ {
+  "date": "2026-11-28 15:01",
+  "victim": "Glizdus",
+  "vlevel": 7,
+  "killers": [
+   [
+    "Venter",
+    62
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Glizdor"
+ },
+ {
+  "date": "2026-11-28 15:01",
+  "victim": "Pusia",
+  "vlevel": 8,
+  "killers": [
+   [
+    "Abahawas",
+    90
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Pie"
  },
  {
   "date": "2026-11-28 15:00",
@@ -135,6 +206,19 @@
   "owner_victim": "Kurier"
  },
  {
+  "date": "2026-11-28 15:00",
+  "victim": "Glizdus",
+  "vlevel": 7,
+  "killers": [
+   [
+    "Memphiz",
+    112
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Glizdor"
+ },
+ {
   "date": "2026-11-28 14:59",
   "victim": "Bone",
   "vlevel": 54,
@@ -195,6 +279,19 @@
   "owner_victim": "Zlodziej Kobiet"
  },
  {
+  "date": "2026-11-28 14:59",
+  "victim": "Orinoko",
+  "vlevel": 7,
+  "killers": [
+   [
+    "Quantumleap",
+    88
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Melepeta"
+ },
+ {
   "date": "2026-11-28 14:58",
   "victim": "Pierogi Ruskie",
   "vlevel": 20,
@@ -206,6 +303,19 @@
   ],
   "tracked_killers": [],
   "owner_victim": "Kopacz Ognia"
+ },
+ {
+  "date": "2026-11-28 14:58",
+  "victim": "Glizdus",
+  "vlevel": 8,
+  "killers": [
+   [
+    "Quantumleap",
+    88
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Glizdor"
  },
  {
   "date": "2026-11-28 14:57",
@@ -255,6 +365,40 @@
   "owner_victim": "Wariat Av"
  },
  {
+  "date": "2026-11-28 14:57",
+  "victim": "Pusia",
+  "vlevel": 8,
+  "killers": [
+   [
+    "Rango",
+    104
+   ],
+   [
+    "Skythalos",
+    50
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Pie"
+ },
+ {
+  "date": "2026-11-28 14:57",
+  "victim": "Orinoko",
+  "vlevel": 7,
+  "killers": [
+   [
+    "Sinister Blitz",
+    null
+   ],
+   [
+    "Abahawas",
+    90
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Melepeta"
+ },
+ {
   "date": "2026-11-28 14:53",
   "victim": "Optachloser",
   "vlevel": 79,
@@ -268,6 +412,23 @@
    "Turrican"
   ],
   "owner_victim": null
+ },
+ {
+  "date": "2026-11-28 14:51",
+  "victim": "Scalabrine",
+  "vlevel": 12,
+  "killers": [
+   [
+    "Lord-Xoroba",
+    100
+   ],
+   [
+    "Optachloser",
+    79
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Tharg"
  },
  {
   "date": "2026-11-28 14:50",
@@ -344,6 +505,23 @@
   ],
   "tracked_killers": [],
   "owner_victim": "Kopacz Ognia"
+ },
+ {
+  "date": "2026-11-28 14:49",
+  "victim": "Orinoko",
+  "vlevel": 7,
+  "killers": [
+   [
+    "Optachloser",
+    79
+   ],
+   [
+    "Quick Ben",
+    30
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Melepeta"
  },
  {
   "date": "2026-11-28 14:48",
@@ -467,6 +645,32 @@
   "owner_victim": null
  },
  {
+  "date": "2026-11-28 14:42",
+  "victim": "Pusia",
+  "vlevel": 8,
+  "killers": [
+   [
+    "Skythalos",
+    50
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Pie"
+ },
+ {
+  "date": "2026-11-28 14:41",
+  "victim": "Orinoko",
+  "vlevel": 7,
+  "killers": [
+   [
+    "Galen Man",
+    42
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Melepeta"
+ },
+ {
   "date": "2026-11-28 14:40",
   "victim": "Parafal",
   "vlevel": 15,
@@ -556,6 +760,19 @@
   "owner_victim": "Bone"
  },
  {
+  "date": "2026-11-28 14:28",
+  "victim": "Scalabrine",
+  "vlevel": 12,
+  "killers": [
+   [
+    "Galen Man",
+    42
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Tharg"
+ },
+ {
   "date": "2026-11-28 13:47",
   "victim": "Pierogi Ruskie",
   "vlevel": 21,
@@ -567,6 +784,19 @@
   ],
   "tracked_killers": [],
   "owner_victim": "Kopacz Ognia"
+ },
+ {
+  "date": "2026-11-28 13:33",
+  "victim": "Pusia",
+  "vlevel": 8,
+  "killers": [
+   [
+    "Abahawas",
+    90
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Pie"
  },
  {
   "date": "2026-11-28 12:16",
