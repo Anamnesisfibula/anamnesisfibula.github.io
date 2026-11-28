@@ -139,6 +139,23 @@
   "owner_victim": "Tharg"
  },
  {
+  "date": "2026-11-28 14:59",
+  "victim": "Zlodziej Kobiet",
+  "vlevel": 35,
+  "killers": [
+   [
+    "Lord-Xoroba",
+    100
+   ],
+   [
+    "Quantumleap",
+    88
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Zlodziej Kobiet"
+ },
+ {
   "date": "2026-11-28 14:58",
   "victim": "Pierogi Ruskie",
   "vlevel": 20,
@@ -262,6 +279,21 @@
   "owner_victim": "Koirr"
  },
  {
+  "date": "2026-11-28 14:50",
+  "victim": "Dembele",
+  "vlevel": 9,
+  "killers": [
+   [
+    "Kanrak",
+    55
+   ]
+  ],
+  "tracked_killers": [
+   "Kanrak"
+  ],
+  "owner_victim": null
+ },
+ {
   "date": "2026-11-28 14:49",
   "victim": "Sir Zawalisty Knight",
   "vlevel": 31,
@@ -290,6 +322,25 @@
   ],
   "tracked_killers": [],
   "owner_victim": "Konga Smash"
+ },
+ {
+  "date": "2026-11-28 14:48",
+  "victim": "Dembele",
+  "vlevel": 10,
+  "killers": [
+   [
+    "Bone",
+    55
+   ],
+   [
+    "Quick Ben",
+    30
+   ]
+  ],
+  "tracked_killers": [
+   "Bone"
+  ],
+  "owner_victim": null
  },
  {
   "date": "2026-11-28 14:46",
