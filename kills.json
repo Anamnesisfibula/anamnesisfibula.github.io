@@ -13,6 +13,19 @@
   "owner_victim": "Zlodziej Kobiet"
  },
  {
+  "date": "2026-11-28 17:02",
+  "victim": "Azaroth",
+  "vlevel": 7,
+  "killers": [
+   [
+    "Eldrazi",
+    18
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Lyzask"
+ },
+ {
   "date": "2026-11-28 15:27",
   "victim": "Kurier",
   "vlevel": 39,
