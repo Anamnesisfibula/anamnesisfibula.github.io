@@ -34,5 +34,11 @@
   "handover_days": 2,
   "together": 3,
   "checked": "2026-11-29 04:59"
+ },
+ {
+  "name": "Tajemniczy Mariusz",
+  "owner": "Turrican",
+  "since": "2026-11-29",
+  "note": "added by hand (Magnus): new sorcerer (first login 2026-11-25), no scanner match; own scanner: 2 exact handovers with Bru'toh (0 min together), also 2 each with Pierogi Ruskie and Walp; but online together with Turrican 73 min, Mystic 30 min; name 'mysterious' ~ Mystic"
  }
 ]
