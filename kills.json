@@ -1,5 +1,20 @@
 [
  {
+  "date": "2026-11-29 11:24",
+  "victim": "Tattersail",
+  "vlevel": 8,
+  "killers": [
+   [
+    "Mroczny Maker",
+    null
+   ]
+  ],
+  "tracked_killers": [
+   "Mroczny Maker"
+  ],
+  "owner_victim": null
+ },
+ {
   "date": "2026-11-29 09:19",
   "victim": "Don Oyche",
   "vlevel": 21,
