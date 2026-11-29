@@ -13,6 +13,19 @@
   "owner_victim": "Kopacz Ognia"
  },
  {
+  "date": "2026-11-29 03:57",
+  "victim": "Wachu Mag",
+  "vlevel": 20,
+  "killers": [
+   [
+    "Sormo E'nath",
+    null
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Koirr"
+ },
+ {
   "date": "2026-11-28 17:19",
   "victim": "Lysynaplet",
   "vlevel": 14,
