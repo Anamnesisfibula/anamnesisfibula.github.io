@@ -13,6 +13,21 @@
   "owner_victim": "Naughty Boy"
  },
  {
+  "date": "2026-11-29 13:20",
+  "victim": "Focaccia",
+  "vlevel": 33,
+  "killers": [
+   [
+    "Sztefan",
+    43
+   ]
+  ],
+  "tracked_killers": [
+   "Sztefan"
+  ],
+  "owner_victim": null
+ },
+ {
   "date": "2026-11-29 13:14",
   "victim": "Naughty Girl",
   "vlevel": 18,
@@ -37,6 +52,34 @@
   ],
   "tracked_killers": [],
   "owner_victim": "Naughty Boy"
+ },
+ {
+  "date": "2026-11-29 12:56",
+  "victim": "Wodywodpecker",
+  "vlevel": 25,
+  "killers": [
+   [
+    "Shorthorn",
+    36
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Wodywodpecker"
+ },
+ {
+  "date": "2026-11-29 12:44",
+  "victim": "Madius",
+  "vlevel": 27,
+  "killers": [
+   [
+    "Sneak",
+    29
+   ]
+  ],
+  "tracked_killers": [
+   "Sneak"
+  ],
+  "owner_victim": null
  },
  {
   "date": "2026-11-29 11:24",
