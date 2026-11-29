@@ -1,5 +1,22 @@
 [
  {
+  "date": "2026-11-29 13:22",
+  "victim": "Sztefan",
+  "vlevel": 43,
+  "killers": [
+   [
+    "Kill Switch",
+    126
+   ],
+   [
+    "Sweeney",
+    102
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Sztefan"
+ },
+ {
   "date": "2026-11-29 13:21",
   "victim": "Naughty Girl",
   "vlevel": 18,
@@ -65,6 +82,19 @@
   ],
   "tracked_killers": [],
   "owner_victim": "Wodywodpecker"
+ },
+ {
+  "date": "2026-11-29 12:45",
+  "victim": "Sneak",
+  "vlevel": 29,
+  "killers": [
+   [
+    "Levan",
+    45
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Sztefan"
  },
  {
   "date": "2026-11-29 12:44",
