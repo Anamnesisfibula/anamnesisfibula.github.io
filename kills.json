@@ -1,5 +1,20 @@
 [
  {
+  "date": "2026-11-29 04:59",
+  "victim": "Sormo E'nath",
+  "vlevel": 7,
+  "killers": [
+   [
+    "Szyje na Drutach",
+    22
+   ]
+  ],
+  "tracked_killers": [
+   "Szyje na Drutach"
+  ],
+  "owner_victim": null
+ },
+ {
   "date": "2026-11-29 04:54",
   "victim": "Szyje na Drucie",
   "vlevel": 14,
@@ -11,6 +26,21 @@
   ],
   "tracked_killers": [],
   "owner_victim": "Kopacz Ognia"
+ },
+ {
+  "date": "2026-11-29 04:08",
+  "victim": "Sormo E'nath",
+  "vlevel": 8,
+  "killers": [
+   [
+    "Mroczny Maker",
+    null
+   ]
+  ],
+  "tracked_killers": [
+   "Mroczny Maker"
+  ],
+  "owner_victim": null
  },
  {
   "date": "2026-11-29 03:57",
