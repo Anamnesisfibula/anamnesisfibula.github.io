@@ -1,5 +1,35 @@
 [
  {
+  "date": "2026-11-29 09:19",
+  "victim": "Don Oyche",
+  "vlevel": 21,
+  "killers": [
+   [
+    "Lord-Xoroba",
+    100
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Has Midre"
+ },
+ {
+  "date": "2026-11-29 08:30",
+  "victim": "Ghazphantom",
+  "vlevel": 30,
+  "killers": [
+   [
+    "Felipe Reyes",
+    8
+   ],
+   [
+    "Tattersail",
+    null
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Stare Narty Malysza"
+ },
+ {
   "date": "2026-11-29 08:10",
   "victim": "Rorz",
   "vlevel": 35,
