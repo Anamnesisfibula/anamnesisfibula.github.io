@@ -1,5 +1,22 @@
 [
  {
+  "date": "2026-11-29 08:10",
+  "victim": "Rorz",
+  "vlevel": 35,
+  "killers": [
+   [
+    "Galen Man",
+    41
+   ],
+   [
+    "Lord-Xoroba",
+    100
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Rorz"
+ },
+ {
   "date": "2026-11-29 04:59",
   "victim": "Sormo E'nath",
   "vlevel": 7,
