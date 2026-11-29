@@ -1,5 +1,44 @@
 [
  {
+  "date": "2026-11-29 13:21",
+  "victim": "Naughty Girl",
+  "vlevel": 18,
+  "killers": [
+   [
+    "Murken",
+    100
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Naughty Boy"
+ },
+ {
+  "date": "2026-11-29 13:14",
+  "victim": "Naughty Girl",
+  "vlevel": 18,
+  "killers": [
+   [
+    "Murken",
+    100
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Naughty Boy"
+ },
+ {
+  "date": "2026-11-29 13:11",
+  "victim": "Naughty Girl",
+  "vlevel": 19,
+  "killers": [
+   [
+    "Focaccia",
+    33
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Naughty Boy"
+ },
+ {
   "date": "2026-11-29 11:24",
   "victim": "Tattersail",
   "vlevel": 8,
@@ -865,6 +904,19 @@
   ],
   "tracked_killers": [],
   "owner_victim": "Konga Smash"
+ },
+ {
+  "date": "2026-11-28 14:38",
+  "victim": "Uhuh",
+  "vlevel": 7,
+  "killers": [
+   [
+    "Parafal",
+    14
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Turrican"
  },
  {
   "date": "2026-11-28 14:37",
