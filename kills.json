@@ -82,6 +82,21 @@
   "owner_victim": null
  },
  {
+  "date": "2026-11-29 12:43",
+  "victim": "Junkyard Dawg",
+  "vlevel": 22,
+  "killers": [
+   [
+    "Sneak",
+    29
+   ]
+  ],
+  "tracked_killers": [
+   "Sneak"
+  ],
+  "owner_victim": null
+ },
+ {
   "date": "2026-11-29 11:24",
   "victim": "Tattersail",
   "vlevel": 8,
