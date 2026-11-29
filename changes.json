@@ -957,5 +957,21 @@
   "owner": "Glizdor",
   "via": "reported by admin (fought us 2026-11-28)",
   "score": "-"
+ },
+ {
+  "date": "2026-11-29",
+  "type": "guild_change",
+  "name": "Ell",
+  "owner": "Ell",
+  "from": "Bullywannabes",
+  "to": "no guild"
+ },
+ {
+  "date": "2026-11-29",
+  "type": "guild_change",
+  "name": "Diva",
+  "owner": "Ell",
+  "from": "Reformed Bullies",
+  "to": "no guild"
  }
 ]
