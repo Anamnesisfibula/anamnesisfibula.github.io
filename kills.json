@@ -45,6 +45,21 @@
   "owner_victim": null
  },
  {
+  "date": "2026-11-29 13:20",
+  "victim": "Flareon",
+  "vlevel": 8,
+  "killers": [
+   [
+    "Sztefan",
+    43
+   ]
+  ],
+  "tracked_killers": [
+   "Sztefan"
+  ],
+  "owner_victim": null
+ },
+ {
   "date": "2026-11-29 13:14",
   "victim": "Naughty Girl",
   "vlevel": 18,
