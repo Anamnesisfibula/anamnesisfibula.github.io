@@ -1,5 +1,22 @@
 [
  {
+  "date": "2026-11-30 11:15",
+  "victim": "Morre",
+  "vlevel": 38,
+  "killers": [
+   [
+    "Og Snake",
+    39
+   ],
+   [
+    "Galen Man",
+    41
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Dawaj milion"
+ },
+ {
   "date": "2026-11-30 07:07",
   "victim": "Ghazphantom",
   "vlevel": 29,
