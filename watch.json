@@ -52,5 +52,23 @@
   "handover_days": 1,
   "together": 1,
   "checked": "2026-11-30 19:20"
+ },
+ {
+  "name": "Fuksik",
+  "owner": "Tharg",
+  "since": "2026-11-30",
+  "note": "added by hand (admin): sorcerer lvl 8 (first login 2026-11-23), no scanner match; own check: 3 exact handovers with Rider on 2026-11-30 (12:52, 13:34, 17:23); but online together with Rider on 2026-11-27 (10:07-10:19 and 13:13-13:28)",
+  "handover_days": 1,
+  "together": 2,
+  "checked": "2026-11-30 19:30"
+ },
+ {
+  "name": "Nea",
+  "owner": "Koirr",
+  "since": "2026-11-30",
+  "note": "added by hand (admin): rookgaard char lvl 8 (first login 2026-11-28), no scanner match; own check: swapped with Wachu Mag both ways on 2026-11-29 (10:43 and 11:14); but online together with Wachu Mag 2026-11-28 22:14-22:45 (identical session) and 2026-11-29 09:59-10:01",
+  "handover_days": 1,
+  "together": 2,
+  "checked": "2026-11-30 19:30"
  }
 ]
