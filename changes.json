@@ -979,7 +979,7 @@
   "type": "new_alt",
   "name": "Sprawa Wyjasniona",
   "owner": "Wolodyjowski",
-  "via": "added by hand (Magnus), from the watchlist",
+  "via": "added by hand (admin), from the watchlist",
   "score": "-"
  },
  {
@@ -987,7 +987,7 @@
   "type": "new_alt",
   "name": "Szkaradny",
   "owner": "Wolodyjowski",
-  "via": "added by Claude for Magnus: helps the enemy, owner unknown",
+  "via": "added by admin: helps the enemy, owner unknown",
   "score": "-"
  },
  {
@@ -995,7 +995,7 @@
   "type": "new_alt",
   "name": "Zosiek Makaron",
   "owner": "Wolodyjowski",
-  "via": "added by Claude for Magnus: scanner 150 with Szkaradny",
+  "via": "added by admin: scanner 150 with Szkaradny",
   "score": "-"
  }
 ]
