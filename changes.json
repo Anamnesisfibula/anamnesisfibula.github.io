@@ -973,5 +973,13 @@
   "owner": "Ell",
   "from": "Reformed Bullies",
   "to": "no guild"
+ },
+ {
+  "date": "2026-11-30",
+  "type": "new_alt",
+  "name": "Sprawa Wyjasniona",
+  "owner": "Wolodyjowski",
+  "via": "added by hand (Magnus), from the watchlist",
+  "score": "-"
  }
 ]
