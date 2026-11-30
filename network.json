@@ -1490,6 +1490,13 @@
    "l": 1,
    "v": "No vocation",
    "ls": "2026-11-13 00:34"
+  },
+  "Rzydkiewka": {
+   "g": "X",
+   "r": "",
+   "l": 8,
+   "v": "Druid",
+   "ls": "2026-11-29 19:47"
   }
  },
  "clusters": [
@@ -2003,6 +2010,12 @@
      "Mroczny Marcelo",
      "n",
      "name only"
+    ],
+    [
+     "Rzydkiewka",
+     "h",
+     "own check: 3 exact handovers with Wachu Mag (27.11, 29.11), never online together; same session as Mroczny Maker 29.11",
+     "2026-11-30"
     ]
    ]
   ],
