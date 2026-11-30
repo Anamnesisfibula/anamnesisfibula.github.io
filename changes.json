@@ -976,11 +976,10 @@
  },
  {
   "date": "2026-11-30",
-  "type": "new_alt",
+  "type": "added",
   "name": "Sprawa Wyjasniona",
-  "owner": "Wolodyjowski",
-  "via": "added by hand (admin), from the watchlist",
-  "score": "-"
+  "owner": "Sprawa Wyjasniona",
+  "via": "added by admin: own player, helps the enemy"
  },
  {
   "date": "2026-11-30",
