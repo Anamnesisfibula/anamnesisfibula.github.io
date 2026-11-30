@@ -995,5 +995,13 @@
   "owner": "Szkaradny",
   "via": "added by admin: scanner 150 with Szkaradny",
   "score": "-"
+ },
+ {
+  "date": "2026-11-30",
+  "type": "guild_change",
+  "name": "Naughty Boy",
+  "owner": "Naughty Boy",
+  "from": "Stare Gity",
+  "to": "no guild"
  }
 ]
