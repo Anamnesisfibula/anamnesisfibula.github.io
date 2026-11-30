@@ -1,5 +1,22 @@
 [
  {
+  "date": "2026-11-30 07:07",
+  "victim": "Ghazphantom",
+  "vlevel": 29,
+  "killers": [
+   [
+    "Ximbica",
+    null
+   ],
+   [
+    "Celestial Phasis",
+    null
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Stare Narty Malysza"
+ },
+ {
   "date": "2026-11-30 01:22",
   "victim": "Endurion",
   "vlevel": 19,
