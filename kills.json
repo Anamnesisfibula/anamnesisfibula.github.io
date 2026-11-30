@@ -17,6 +17,21 @@
   "owner_victim": "Losos Saint"
  },
  {
+  "date": "2026-11-30 12:18",
+  "victim": "Dildo",
+  "vlevel": 8,
+  "killers": [
+   [
+    "Hulaj Dusza",
+    83
+   ]
+  ],
+  "tracked_killers": [
+   "Hulaj Dusza"
+  ],
+  "owner_victim": null
+ },
+ {
   "date": "2026-11-30 12:14",
   "victim": "Foxi",
   "vlevel": 19,
