@@ -981,5 +981,21 @@
   "owner": "Wolodyjowski",
   "via": "added by hand (Magnus), from the watchlist",
   "score": "-"
+ },
+ {
+  "date": "2026-11-30",
+  "type": "new_alt",
+  "name": "Szkaradny",
+  "owner": "Wolodyjowski",
+  "via": "added by Claude for Magnus: second client with Sprawa Wyjasniona",
+  "score": "-"
+ },
+ {
+  "date": "2026-11-30",
+  "type": "new_alt",
+  "name": "Zosiek Makaron",
+  "owner": "Wolodyjowski",
+  "via": "added by Claude for Magnus: scanner 150 with Szkaradny",
+  "score": "-"
  }
 ]

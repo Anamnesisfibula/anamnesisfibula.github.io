@@ -1476,6 +1476,20 @@
    "l": 20,
    "v": "Elder Druid",
    "ls": "2026-11-30 01:31"
+  },
+  "Szkaradny": {
+   "g": "X",
+   "r": "",
+   "l": 20,
+   "v": "Elder Druid",
+   "ls": "2026-11-30 02:48"
+  },
+  "Zosiek Makaron": {
+   "g": "X",
+   "r": "",
+   "l": 1,
+   "v": "",
+   "ls": "2026-11-13 00:34"
   }
  },
  "clusters": [
@@ -1797,6 +1811,18 @@
      "Sprawa Wyjasniona",
      "m",
      "added by hand (Magnus): exact handovers with Dazzling 2026-11-09 23:10 / 23:26 and 11-16 18:08, Underlord 11-17 15:14; logs in/out the same minute as Wolodyjowski (second client); no scanner match; ML trainer",
+     "2026-11-30"
+    ],
+    [
+     "Szkaradny",
+     "m",
+     "second client with Sprawa Wyjasniona: same-minute login/logout 2026-11-16 05:23-08:52, logout 11-16 05:06 and 11-19 00:56, ~36 h online together; same profile (lvl 20 Elder Druid, Carlin, ML trainer); scanner: Zosiek Makaron 150",
+     "2026-11-30"
+    ],
+    [
+     "Zosiek Makaron",
+     "m",
+     "scanner score 150 with Szkaradny, never online together (lvl 1 Rookgaard)",
      "2026-11-30"
     ]
    ]
