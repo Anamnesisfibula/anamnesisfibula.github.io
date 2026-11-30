@@ -1,5 +1,22 @@
 [
  {
+  "date": "2026-11-30 12:32",
+  "victim": "Losos Saint",
+  "vlevel": 37,
+  "killers": [
+   [
+    "Galen Man",
+    41
+   ],
+   [
+    "Quick Ben",
+    29
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Losos Saint"
+ },
+ {
   "date": "2026-11-30 11:15",
   "victim": "Morre",
   "vlevel": 38,
