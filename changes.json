@@ -984,17 +984,16 @@
  },
  {
   "date": "2026-11-30",
-  "type": "new_alt",
+  "type": "added",
   "name": "Szkaradny",
-  "owner": "Wolodyjowski",
-  "via": "added by admin: helps the enemy, owner unknown",
-  "score": "-"
+  "owner": "Szkaradny",
+  "via": "added by admin: own player, helps the enemy"
  },
  {
   "date": "2026-11-30",
   "type": "new_alt",
   "name": "Zosiek Makaron",
-  "owner": "Wolodyjowski",
+  "owner": "Szkaradny",
   "via": "added by admin: scanner 150 with Szkaradny",
   "score": "-"
  }

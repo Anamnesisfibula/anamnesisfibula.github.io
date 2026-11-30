@@ -1812,18 +1812,6 @@
      "l",
      "added by hand (admin: helps the enemy, owner uncertain). Weak-medium link to owner: Dazzling session 2026-11-09 23:10-23:26 fits exactly between two Sprawa sessions; other same-minute matches (Dazzling 11-16, Underlord 11-17) are common by chance; no scanner match; ML trainer",
      "2026-11-30"
-    ],
-    [
-     "Szkaradny",
-     "m",
-     "kept by admin (helps the enemy; owner unknown, placed here loosely): not the same person as Sprawa Wyjasniona (often online together, likely a hunting/training partner); same-minute times 11-16 05:06/05:23 were server save; scanner: Zosiek Makaron 150",
-     "2026-11-30"
-    ],
-    [
-     "Zosiek Makaron",
-     "m",
-     "scanner score 150 with Szkaradny, never online together (lvl 1 Rookgaard)",
-     "2026-11-30"
     ]
    ]
   ],
@@ -2708,6 +2696,18 @@
    "Robie Sydyki",
    "X",
    []
+  ],
+  [
+   "Szkaradny",
+   "X",
+   [
+    [
+     "Zosiek Makaron",
+     "m",
+     "scanner score 150 with Szkaradny, never online together (lvl 1 Rookgaard)",
+     "2026-11-30"
+    ]
+   ]
   ]
  ],
  "scanned": "2026-11-29 04:59",
