@@ -1,5 +1,22 @@
 [
  {
+  "date": "2026-11-30 12:42",
+  "victim": "Rzydkiewka",
+  "vlevel": 8,
+  "killers": [
+   [
+    "Galen Man",
+    41
+   ],
+   [
+    "a field item",
+    null
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Koirr"
+ },
+ {
   "date": "2026-11-30 12:32",
   "victim": "Losos Saint",
   "vlevel": 37,
