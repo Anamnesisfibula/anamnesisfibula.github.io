@@ -1,5 +1,18 @@
 [
  {
+  "date": "2026-11-30 01:22",
+  "victim": "Endurion",
+  "vlevel": 19,
+  "killers": [
+   [
+    "Zarken",
+    11
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Tharg"
+ },
+ {
   "date": "2026-11-30 00:59",
   "victim": "Ghazphantom",
   "vlevel": 29,
