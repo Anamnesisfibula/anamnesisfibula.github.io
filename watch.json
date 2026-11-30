@@ -43,5 +43,14 @@
   "handover_days": 2,
   "together": 8,
   "checked": "2026-11-30 04:44"
+ },
+ {
+  "name": "Zwidus",
+  "owner": "Samba'sky",
+  "since": "2026-11-30",
+  "note": "added by hand (admin): new sorcerer (first login 2026-11-28, lvl 9, Carlin), no scanner match; own check: 3 exact handovers with Samba'sky on 2026-11-29 (14:46, 16:58, 18:25) plus one 3 min apart (16:40/16:43); but online together with Samba'sky 15 min on 2026-11-28 (23:04-23:19)",
+  "handover_days": 1,
+  "together": 1,
+  "checked": "2026-11-30 19:20"
  }
 ]
