@@ -1,5 +1,18 @@
 [
  {
+  "date": "2026-12-01 08:18",
+  "victim": "The Porucznik",
+  "vlevel": 20,
+  "killers": [
+   [
+    "Mendoz",
+    28
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Kanrak"
+ },
+ {
   "date": "2026-12-01 07:50",
   "victim": "Wodywodpecker",
   "vlevel": 26,
