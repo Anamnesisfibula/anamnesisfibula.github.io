@@ -1,5 +1,31 @@
 [
  {
+  "date": "2026-12-01 12:47",
+  "victim": "Sprawa Wyjasniona",
+  "vlevel": 20,
+  "killers": [
+   [
+    "Hadara",
+    20
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Sprawa Wyjasniona"
+ },
+ {
+  "date": "2026-12-01 12:47",
+  "victim": "Szkaradny",
+  "vlevel": 20,
+  "killers": [
+   [
+    "Hadara",
+    20
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Szkaradny"
+ },
+ {
   "date": "2026-12-01 08:18",
   "victim": "The Porucznik",
   "vlevel": 20,
