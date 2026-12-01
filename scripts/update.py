@@ -18,6 +18,7 @@ DATA = Path(os.environ.get("DATA_DIR", ROOT / "data"))
 NET = DATA / "network.json"
 STATUS = DATA / "status.json"
 LOG = DATA / "changes.json"
+IGNORE = DATA / "ignore.json"
 KILLS = DATA / "kills.json"
 GUILDS = {"RB": "Reformed Bullies", "BW": "Bullywannabes", "CC": "Carlins Cartel", "WU": "Wyrok Ulicy", "SG": "Stare Gity"}
 MIN_SCORE = 40      # new alt candidates below this are ignored
@@ -49,6 +50,10 @@ def all_names(net):
     for main, _g, alts in net["clusters"]:
         out.append(main); out += [a[0] for a in alts]
     return out
+
+def ignored():
+    """Chars the admin wants kept out of the network (e.g. not at war with us). Scanners never add them."""
+    return {(e["name"] if isinstance(e, dict) else e) for e in load(IGNORE, [])}
 
 def owner_of(net):
     return {n: c[0] for c in net["clusters"] for n in [c[0], *[a[0] for a in c[2]]]}
@@ -139,6 +144,7 @@ def run_scan():
     today = now()[:10]
     chars, clusters = net["chars"], net["clusters"]
     own = owner_of(net)
+    skip = ignored()
 
     # 1) new guild members become their own entry
     for code, gname in GUILDS.items():
@@ -168,7 +174,7 @@ def run_scan():
             chars[n] = p  # never removed: a char stays tracked even after leaving a guild
         for e in scanner(s, n):
             other, score = e.get("name"), float(e.get("score") or 0)
-            if not other or score < MIN_SCORE or other in own: continue
+            if not other or score < MIN_SCORE or other in own or other in skip: continue
             shared = (e.get("overlap") or {}).get("status") == "confirmed"
             cf = "h" if score >= HIGH_SCORE and not shared else "m"
             ev = f"score {round(score)} with {n}" + (", shared online time" if shared else "") + f" (new {today})"
@@ -250,9 +256,10 @@ def link_new(s, net, own, chars, clusters, log, name, note, today, log_added=Tru
     else:
         clusters.append([name, chars.get(name, {}).get("g", "X"), []]); own[name] = name; main = name
     if log_added: log.append({"date": today, "type": "added", "name": name, "owner": main, "guild": note})
+    skip = ignored()
     for e in res:
         other = e.get("name")
-        if not other or other in own: continue
+        if not other or other in own or other in skip: continue
         score = float(e["score"]); shared = (e.get("overlap") or {}).get("status") == "confirmed"
         cf = "h" if score >= HIGH_SCORE and not shared else "m"
         next(c for c in clusters if c[0] == own[name])[2].append([other, cf, f"score {round(score)} with {name}" + (", shared online time" if shared else "") + f" (new {today})", today])
@@ -343,6 +350,38 @@ def handovers(events, tracked):
                 for x in near_out - {t}: cnt[t][x].add(day)
     return cnt
 
+def handover_counts(events, name):
+    """Number of handover ticks between name and every other char (same or next 5-min tick)."""
+    from collections import Counter
+    c = Counter()
+    for i, (ts, ins, outs) in enumerate(events):
+        nxt = events[i + 1] if i + 1 < len(events) and events[i + 1][0] - ts <= 6 * 60 else None
+        if name in outs: c.update(set(ins) | set(nxt[1] if nxt else []))
+        if name in ins: c.update(set(outs) | set(nxt[2] if nxt else []))
+    c.pop(name, None)
+    return c
+
+def online_together(events, a, b):
+    """Snapshots where a and b were both online."""
+    on, prev, n = set(), None, 0
+    for ts, ins, outs in events:
+        if prev and ts - prev > 20 * 60: on = set()
+        prev = ts; on |= set(ins); on -= set(outs)
+        if a in on and b in on: n += 1
+    return n
+
+def better_partner(events, own, x, t):
+    """A char outside t's account that explains x's handovers clearly better than t does: at least 6 and
+    twice as many handovers with x, and never online together with x. Then t only logged out at the same time (e.g. hunting together)."""
+    c = handover_counts(events, x)
+    group = {n for n, o in own.items() if o == own[t]}
+    mine = max((c[g] for g in group), default=0)
+    for y, k in c.most_common(10):
+        if k < max(6, 2 * mine): break   # clearly better, not just noise
+        if y in group: continue
+        if online_together(events, x, y) == 0: return y, k, mine
+    return None
+
 def check_watch(net, log, events, alert_days=4):
     """Count handover days and online-together snapshots between each watched char and its owner's chars.
     Logs a 'watch' change once when handovers keep recurring."""
@@ -372,7 +411,7 @@ def run_ownscan(min_days=2, max_verify=60):
     events = load(EVENTS, [])
     if len(events) < 50:
         print("own scanner: not enough events yet", len(events)); return
-    watched = check_watch(net, log, events)
+    watched = check_watch(net, log, events) | ignored()
     cnt = handovers(events, set(own))
     cands = []
     for t, others in cnt.items():
@@ -391,6 +430,9 @@ def run_ownscan(min_days=2, max_verify=60):
         m, ov = exact_matches(sess(t), sess(x))
         # online at the same time as the tracked char = a different account, not a handover
         if m < 4 or ov > 0: continue
+        alt = better_partner(events, own, x, t)
+        if alt:
+            print(f"own scanner: skip {x} (via {t}): {alt[0]} has {alt[1]} handovers with it vs {alt[2]}"); continue
         main = own[t]
         if per_owner.get(main, 0) >= 3: continue   # one busy account must not flood its owner
         per_owner[main] = per_owner.get(main, 0) + 1
