@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-01 01:55",
+  "victim": "Tharg",
+  "vlevel": 62,
+  "killers": [
+   [
+    "a dwarf geomancer",
+    null
+   ]
+  ],
+  "pve": true,
+  "tracked_killers": [],
+  "owner_victim": "Tharg"
+ },
+ {
   "date": "2026-11-30 12:42",
   "victim": "Rzydkiewka",
   "vlevel": 8,
