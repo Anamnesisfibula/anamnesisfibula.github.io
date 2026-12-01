@@ -573,6 +573,13 @@
    "l": 22,
    "v": "Master Sorcerer",
    "ls": "2026-11-25 16:31"
+  },
+  "Biskvi": {
+   "g": "X",
+   "r": "",
+   "l": 21,
+   "v": "Master Sorcerer",
+   "ls": "2026-11-30 21:40"
   }
  },
  "clusters": [
@@ -605,6 +612,12 @@
      "Lingerin Steve",
      "h",
      "score 208, shared online time; identical trade ads in chat"
+    ],
+    [
+     "Biskvi",
+     "h",
+     "score 84; same trade ad as Konga in chat; killed Eclipse and Zafeminowany Polak",
+     "2026-12-01"
     ]
    ]
   ],
