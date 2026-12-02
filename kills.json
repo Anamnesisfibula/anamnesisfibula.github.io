@@ -1,5 +1,22 @@
 [
  {
+  "date": "2026-12-02 12:30",
+  "victim": "Bubblebea",
+  "vlevel": 19,
+  "killers": [
+   [
+    "Ximbica",
+    null
+   ],
+   [
+    "Carury",
+    8
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Kanrak"
+ },
+ {
   "date": "2026-12-02 12:19",
   "victim": "Kanrak",
   "vlevel": 53,
