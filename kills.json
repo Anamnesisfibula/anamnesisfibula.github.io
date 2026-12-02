@@ -1,5 +1,22 @@
 [
  {
+  "date": "2026-12-02 10:09",
+  "victim": "Mituzm",
+  "vlevel": 16,
+  "killers": [
+   [
+    "Meikelsito",
+    31
+   ],
+   [
+    "Romanovski",
+    31
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Azifaralek"
+ },
+ {
   "date": "2026-12-02 09:24",
   "victim": "Runethree",
   "vlevel": 12,
