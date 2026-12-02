@@ -26,6 +26,21 @@
   "owner_victim": "Lyzask"
  },
  {
+  "date": "2026-12-02 02:44",
+  "victim": "Tattersail",
+  "vlevel": 9,
+  "killers": [
+   [
+    "Ghazphantom",
+    28
+   ]
+  ],
+  "tracked_killers": [
+   "Ghazphantom"
+  ],
+  "owner_victim": null
+ },
+ {
   "date": "2026-12-01 13:53",
   "victim": "Mituzm",
   "vlevel": 17,
