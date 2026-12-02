@@ -1,5 +1,18 @@
 [
  {
+  "date": "2026-12-02 04:47",
+  "victim": "Brother",
+  "vlevel": 14,
+  "killers": [
+   [
+    "Sir Claude",
+    42
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Lyzask"
+ },
+ {
   "date": "2026-12-02 03:19",
   "victim": "Don Oyche",
   "vlevel": 22,
