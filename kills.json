@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-02 13:45",
+  "victim": "Brother",
+  "vlevel": 14,
+  "killers": [
+   [
+    "a minotaur guard",
+    null
+   ]
+  ],
+  "pve": true,
+  "tracked_killers": [],
+  "owner_victim": "Lyzask"
+ },
+ {
   "date": "2026-12-02 13:30",
   "victim": "Mituzm",
   "vlevel": 16,
@@ -11,6 +25,20 @@
   ],
   "tracked_killers": [],
   "owner_victim": "Azifaralek"
+ },
+ {
+  "date": "2026-12-02 13:28",
+  "victim": "Brother",
+  "vlevel": 15,
+  "killers": [
+   [
+    "a minotaur mage",
+    null
+   ]
+  ],
+  "pve": true,
+  "tracked_killers": [],
+  "owner_victim": "Lyzask"
  },
  {
   "date": "2026-12-02 12:30",
