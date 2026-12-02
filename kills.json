@@ -1,5 +1,18 @@
 [
  {
+  "date": "2026-12-02 13:30",
+  "victim": "Mituzm",
+  "vlevel": 16,
+  "killers": [
+   [
+    "Ximbica",
+    null
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Azifaralek"
+ },
+ {
   "date": "2026-12-02 12:30",
   "victim": "Bubblebea",
   "vlevel": 19,
