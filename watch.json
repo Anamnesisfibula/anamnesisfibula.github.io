@@ -9,16 +9,6 @@
   "checked": "2026-12-02 04:19"
  },
  {
-  "name": "Junkyard Dawg",
-  "owner": "Domino",
-  "since": "2026-11-28",
-  "note": "removed as alt: online together with Domino; no scanner match; own scanner: 4 exact handovers with Ymor, seen on 2 days (new 2026-11-28)",
-  "handover_days": 4,
-  "together": 32,
-  "checked": "2026-12-02 04:19",
-  "alerted": "2026-12-01"
- },
- {
   "name": "Acti",
   "owner": "Glizdor",
   "since": "2026-11-28",
