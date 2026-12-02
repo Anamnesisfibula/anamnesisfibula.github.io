@@ -6,7 +6,7 @@
   "note": "removed as alt: online together with Kopacz Ognia's account; own scanner: 7 exact handovers with Sir Zawalisty Knight, seen on 2 days (new 2026-11-27)",
   "handover_days": 2,
   "together": 11,
-  "checked": "2026-12-01 04:31"
+  "checked": "2026-12-02 04:19"
  },
  {
   "name": "Junkyard Dawg",
@@ -15,7 +15,7 @@
   "note": "removed as alt: online together with Domino; no scanner match; own scanner: 4 exact handovers with Ymor, seen on 2 days (new 2026-11-28)",
   "handover_days": 4,
   "together": 32,
-  "checked": "2026-12-01 04:31",
+  "checked": "2026-12-02 04:19",
   "alerted": "2026-12-01"
  },
  {
@@ -25,7 +25,7 @@
   "note": "added by hand (admin): same outfit as the enemy, lives next door to an enemy; no scanner match; own scanner: 2 exact handovers with Glizduch on 2026-11-04 (but 53 min online together)",
   "handover_days": 0,
   "together": 26,
-  "checked": "2026-12-01 04:31"
+  "checked": "2026-12-02 04:19"
  },
  {
   "name": "Fu",
@@ -34,7 +34,7 @@
   "note": "added by hand (admin): no scanner match; own scanner: 3 exact handovers with Night Stalker but 159 min online together; identical session with Energy Field Master 2026-11-27 17:41-17:56 (plays with Domino's chars, maybe second client)",
   "handover_days": 2,
   "together": 3,
-  "checked": "2026-12-01 04:31"
+  "checked": "2026-12-02 04:19"
  },
  {
   "name": "Tajemniczy Mariusz",
@@ -43,7 +43,7 @@
   "note": "added by hand (admin): new sorcerer (first login 2026-11-25), no scanner match; own scanner: 2 exact handovers with Bru'toh (0 min together), also 2 each with Pierogi Ruskie and Walp; but online together with Turrican 73 min, Mystic 30 min; name 'mysterious' ~ Mystic",
   "handover_days": 2,
   "together": 8,
-  "checked": "2026-12-01 04:31"
+  "checked": "2026-12-02 04:19"
  },
  {
   "name": "Zwidus",
@@ -52,7 +52,7 @@
   "note": "added by hand (admin): new sorcerer (first login 2026-11-28, lvl 9, Carlin), no scanner match; own check: 3 exact handovers with Samba'sky on 2026-11-29 (14:46, 16:58, 18:25) plus one 3 min apart (16:40/16:43); but online together with Samba'sky 15 min on 2026-11-28 (23:04-23:19)",
   "handover_days": 1,
   "together": 1,
-  "checked": "2026-12-01 04:31"
+  "checked": "2026-12-02 04:19"
  },
  {
   "name": "Fuksik",
@@ -60,8 +60,8 @@
   "since": "2026-11-30",
   "note": "added by hand (admin): sorcerer lvl 8 (first login 2026-11-23), no scanner match; own check: 3 exact handovers with Rider on 2026-11-30 (12:52, 13:34, 17:23); but online together with Rider on 2026-11-27 (10:07-10:19 and 13:13-13:28)",
   "handover_days": 2,
-  "together": 19,
-  "checked": "2026-12-01 04:31"
+  "together": 7,
+  "checked": "2026-12-02 04:19"
  },
  {
   "name": "Nea",
@@ -70,6 +70,6 @@
   "note": "added by hand (admin): rookgaard char lvl 8 (first login 2026-11-28), no scanner match; own check: swapped with Wachu Mag both ways on 2026-11-29 (10:43 and 11:14); but online together with Wachu Mag 2026-11-28 22:14-22:45 (identical session) and 2026-11-29 09:59-10:01",
   "handover_days": 2,
   "together": 3,
-  "checked": "2026-12-01 04:31"
+  "checked": "2026-12-02 04:19"
  }
 ]
