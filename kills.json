@@ -1,5 +1,31 @@
 [
  {
+  "date": "2026-12-02 03:19",
+  "victim": "Don Oyche",
+  "vlevel": 22,
+  "killers": [
+   [
+    "Zarken",
+    11
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Has Midre"
+ },
+ {
+  "date": "2026-12-02 02:47",
+  "victim": "Azaroth",
+  "vlevel": 7,
+  "killers": [
+   [
+    "Untza",
+    76
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Lyzask"
+ },
+ {
   "date": "2026-12-01 13:53",
   "victim": "Mituzm",
   "vlevel": 17,
