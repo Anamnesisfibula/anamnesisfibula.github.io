@@ -1,5 +1,54 @@
 [
  {
+  "date": "2026-12-02 12:19",
+  "victim": "Kanrak",
+  "vlevel": 53,
+  "killers": [
+   [
+    "Mendoz",
+    28
+   ],
+   [
+    "Leike",
+    null
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Kanrak"
+ },
+ {
+  "date": "2026-12-02 12:03",
+  "victim": "Samba'sky",
+  "vlevel": 76,
+  "killers": [
+   [
+    "a behemoth",
+    null
+   ]
+  ],
+  "pve": true,
+  "tracked_killers": [],
+  "owner_victim": "Samba'sky"
+ },
+ {
+  "date": "2026-12-02 12:01",
+  "victim": "Hulaj Dusza",
+  "vlevel": 83,
+  "killers": [
+   [
+    "behemoth",
+    null
+   ],
+   [
+    "a priestess",
+    null
+   ]
+  ],
+  "pve": true,
+  "tracked_killers": [],
+  "owner_victim": "Hulaj Dusza"
+ },
+ {
   "date": "2026-12-02 10:09",
   "victim": "Mituzm",
   "vlevel": 16,
