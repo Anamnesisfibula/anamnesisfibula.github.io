@@ -1,5 +1,25 @@
 [
  {
+  "date": "2026-12-03 15:04",
+  "victim": "Tyrionix",
+  "vlevel": 21,
+  "killers": [
+   [
+    "Pie",
+    20
+   ],
+   [
+    "Xinup Saint",
+    30
+   ]
+  ],
+  "tracked_killers": [
+   "Pie",
+   "Xinup Saint"
+  ],
+  "owner_victim": null
+ },
+ {
   "date": "2026-12-03 13:50",
   "victim": "Cracky Chan",
   "vlevel": 17,
