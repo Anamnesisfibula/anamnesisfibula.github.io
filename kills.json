@@ -1,5 +1,18 @@
 [
  {
+  "date": "2026-12-03 11:15",
+  "victim": "Mituzm",
+  "vlevel": 15,
+  "killers": [
+   [
+    "Crawlerz",
+    80
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Azifaralek"
+ },
+ {
   "date": "2026-12-02 16:11",
   "victim": "Wodywodpecker",
   "vlevel": 25,
