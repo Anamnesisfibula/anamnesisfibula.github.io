@@ -1,5 +1,20 @@
 [
  {
+  "date": "2026-12-03 13:50",
+  "victim": "Cracky Chan",
+  "vlevel": 17,
+  "killers": [
+   [
+    "Pie",
+    20
+   ]
+  ],
+  "tracked_killers": [
+   "Pie"
+  ],
+  "owner_victim": null
+ },
+ {
   "date": "2026-12-03 13:35",
   "victim": "Sargent",
   "vlevel": 26,
