@@ -49,6 +49,23 @@
   "owner_victim": "Rorz"
  },
  {
+  "date": "2026-12-03 15:39",
+  "victim": "Sneak",
+  "vlevel": 29,
+  "killers": [
+   [
+    "Muramasa",
+    56
+   ],
+   [
+    "Zarken",
+    11
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Sztefan"
+ },
+ {
   "date": "2026-12-03 15:19",
   "victim": "Startz",
   "vlevel": 20,
