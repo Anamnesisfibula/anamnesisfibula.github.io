@@ -15,6 +15,21 @@
   "owner_victim": null
  },
  {
+  "date": "2026-12-03 15:19",
+  "victim": "Startz",
+  "vlevel": 20,
+  "killers": [
+   [
+    "Sneak",
+    29
+   ]
+  ],
+  "tracked_killers": [
+   "Sneak"
+  ],
+  "owner_victim": null
+ },
+ {
   "date": "2026-12-03 15:04",
   "victim": "Tyrionix",
   "vlevel": 21,
