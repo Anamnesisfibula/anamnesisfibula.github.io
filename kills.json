@@ -1,5 +1,22 @@
 [
  {
+  "date": "2026-12-03 16:03",
+  "victim": "Pusia",
+  "vlevel": 8,
+  "killers": [
+   [
+    "Ximbica",
+    null
+   ],
+   [
+    "Muramasa",
+    56
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Pie"
+ },
+ {
   "date": "2026-12-03 15:53",
   "victim": "Carury",
   "vlevel": 13,
