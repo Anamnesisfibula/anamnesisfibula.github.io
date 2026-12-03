@@ -1,5 +1,22 @@
 [
  {
+  "date": "2026-12-03 12:10",
+  "victim": "Rzydkiewka",
+  "vlevel": 8,
+  "killers": [
+   [
+    "Gimme The Loot",
+    null
+   ],
+   [
+    "a field item",
+    null
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Koirr"
+ },
+ {
   "date": "2026-12-03 11:15",
   "victim": "Mituzm",
   "vlevel": 15,
