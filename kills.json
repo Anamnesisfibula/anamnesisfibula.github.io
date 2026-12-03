@@ -1,5 +1,20 @@
 [
  {
+  "date": "2026-12-03 12:57",
+  "victim": "Galen Man",
+  "vlevel": 41,
+  "killers": [
+   [
+    "Glizdor",
+    73
+   ]
+  ],
+  "tracked_killers": [
+   "Glizdor"
+  ],
+  "owner_victim": null
+ },
+ {
   "date": "2026-12-03 12:10",
   "victim": "Rzydkiewka",
   "vlevel": 8,
