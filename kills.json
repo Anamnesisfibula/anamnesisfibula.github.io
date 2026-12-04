@@ -1,5 +1,37 @@
 [
  {
+  "date": "2026-12-04 11:18",
+  "victim": "Marroquino",
+  "vlevel": 19,
+  "killers": [
+   [
+    "Wachu Mag",
+    null
+   ]
+  ],
+  "tracked_killers": [
+   "Wachu Mag"
+  ],
+  "owner_victim": null
+ },
+ {
+  "date": "2026-12-04 10:59",
+  "victim": "Ghazphantom",
+  "vlevel": 28,
+  "killers": [
+   [
+    "Quick Ben",
+    30
+   ],
+   [
+    "Galen Man",
+    40
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Stare Narty Malysza"
+ },
+ {
   "date": "2026-12-04 08:23",
   "victim": "Ultimate Hooker",
   "vlevel": 19,
