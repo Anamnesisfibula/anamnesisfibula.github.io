@@ -32,6 +32,21 @@
   "owner_victim": null
  },
  {
+  "date": "2026-12-03 15:53",
+  "victim": "Sargent",
+  "vlevel": 25,
+  "killers": [
+   [
+    "Sztefan",
+    42
+   ]
+  ],
+  "tracked_killers": [
+   "Sztefan"
+  ],
+  "owner_victim": null
+ },
+ {
   "date": "2026-12-03 15:40",
   "victim": "Aiming",
   "vlevel": 14,
