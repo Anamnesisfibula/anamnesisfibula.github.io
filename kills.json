@@ -1,5 +1,50 @@
 [
  {
+  "date": "2026-12-04 05:14",
+  "victim": "Ultimate Hooker",
+  "vlevel": 19,
+  "killers": [
+   [
+    "Shadowfiend",
+    24
+   ]
+  ],
+  "tracked_killers": [
+   "Shadowfiend"
+  ],
+  "owner_victim": null
+ },
+ {
+  "date": "2026-12-04 05:05",
+  "victim": "Ultimate Hooker",
+  "vlevel": 19,
+  "killers": [
+   [
+    "Shadowfiend",
+    24
+   ]
+  ],
+  "tracked_killers": [
+   "Shadowfiend"
+  ],
+  "owner_victim": null
+ },
+ {
+  "date": "2026-12-04 03:53",
+  "victim": "Diomethea",
+  "vlevel": 28,
+  "killers": [
+   [
+    "Night Stalker",
+    53
+   ]
+  ],
+  "tracked_killers": [
+   "Night Stalker"
+  ],
+  "owner_victim": null
+ },
+ {
   "date": "2026-12-03 23:44",
   "victim": "Sprawa Wyjasniona",
   "vlevel": 19,
