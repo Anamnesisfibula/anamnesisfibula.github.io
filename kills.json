@@ -1,5 +1,18 @@
 [
  {
+  "date": "2026-12-04 11:44",
+  "victim": "Hulaj Dusza",
+  "vlevel": 82,
+  "killers": [
+   [
+    "Krug",
+    105
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Hulaj Dusza"
+ },
+ {
   "date": "2026-12-04 11:18",
   "victim": "Marroquino",
   "vlevel": 19,
