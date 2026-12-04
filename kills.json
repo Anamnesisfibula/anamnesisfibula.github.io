@@ -1,5 +1,20 @@
 [
  {
+  "date": "2026-12-04 08:23",
+  "victim": "Ultimate Hooker",
+  "vlevel": 19,
+  "killers": [
+   [
+    "Ymor",
+    27
+   ]
+  ],
+  "tracked_killers": [
+   "Ymor"
+  ],
+  "owner_victim": null
+ },
+ {
   "date": "2026-12-04 06:46",
   "victim": "Koirr",
   "vlevel": 55,
