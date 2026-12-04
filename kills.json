@@ -1,5 +1,18 @@
 [
  {
+  "date": "2026-12-04 15:30",
+  "victim": "Sunia",
+  "vlevel": 8,
+  "killers": [
+   [
+    "Ultimate Hooker",
+    19
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Pie"
+ },
+ {
   "date": "2026-12-04 15:01",
   "victim": "Flats",
   "vlevel": 17,
