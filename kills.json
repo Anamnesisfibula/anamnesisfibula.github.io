@@ -1,5 +1,18 @@
 [
  {
+  "date": "2026-12-03 17:58",
+  "victim": "Sprawa Wyjasniona",
+  "vlevel": 19,
+  "killers": [
+   [
+    "Diomethea",
+    27
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Sprawa Wyjasniona"
+ },
+ {
   "date": "2026-12-03 16:03",
   "victim": "Pusia",
   "vlevel": 8,
