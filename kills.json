@@ -17,6 +17,36 @@
   "owner_victim": "Pie"
  },
  {
+  "date": "2026-12-03 15:55",
+  "victim": "Szybki bolcik",
+  "vlevel": 15,
+  "killers": [
+   [
+    "Sztefan",
+    42
+   ]
+  ],
+  "tracked_killers": [
+   "Sztefan"
+  ],
+  "owner_victim": null
+ },
+ {
+  "date": "2026-12-03 15:54",
+  "victim": "Szybki bolcik",
+  "vlevel": 15,
+  "killers": [
+   [
+    "Sztefan",
+    42
+   ]
+  ],
+  "tracked_killers": [
+   "Sztefan"
+  ],
+  "owner_victim": null
+ },
+ {
   "date": "2026-12-03 15:53",
   "victim": "Carury",
   "vlevel": 13,
@@ -35,6 +65,36 @@
   "date": "2026-12-03 15:53",
   "victim": "Sargent",
   "vlevel": 25,
+  "killers": [
+   [
+    "Sztefan",
+    42
+   ]
+  ],
+  "tracked_killers": [
+   "Sztefan"
+  ],
+  "owner_victim": null
+ },
+ {
+  "date": "2026-12-03 15:53",
+  "victim": "Kryzito",
+  "vlevel": 17,
+  "killers": [
+   [
+    "Sztefan",
+    42
+   ]
+  ],
+  "tracked_killers": [
+   "Sztefan"
+  ],
+  "owner_victim": null
+ },
+ {
+  "date": "2026-12-03 15:53",
+  "victim": "Falido master",
+  "vlevel": 18,
   "killers": [
    [
     "Sztefan",
