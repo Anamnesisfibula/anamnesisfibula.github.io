@@ -17,6 +17,21 @@
   "owner_victim": "Koirr"
  },
  {
+  "date": "2026-12-05 08:51",
+  "victim": "Tattersail",
+  "vlevel": 10,
+  "killers": [
+   [
+    "Wachu Mag",
+    null
+   ]
+  ],
+  "tracked_killers": [
+   "Wachu Mag"
+  ],
+  "owner_victim": null
+ },
+ {
   "date": "2026-12-05 04:11",
   "victim": "Tester Sd",
   "vlevel": 8,
