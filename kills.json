@@ -1,5 +1,20 @@
 [
  {
+  "date": "2026-12-05 04:00",
+  "victim": "Foxi",
+  "vlevel": 18,
+  "killers": [
+   [
+    "Wachu Mag",
+    null
+   ]
+  ],
+  "tracked_killers": [
+   "Wachu Mag"
+  ],
+  "owner_victim": null
+ },
+ {
   "date": "2026-12-04 15:30",
   "victim": "Sunia",
   "vlevel": 8,
