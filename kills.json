@@ -1,5 +1,22 @@
 [
  {
+  "date": "2026-12-05 08:53",
+  "victim": "Wachu Mag",
+  "vlevel": 19,
+  "killers": [
+   [
+    "Ximbica",
+    null
+   ],
+   [
+    "Sinwar",
+    28
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Koirr"
+ },
+ {
   "date": "2026-12-05 04:11",
   "victim": "Tester Sd",
   "vlevel": 8,
