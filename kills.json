@@ -1,5 +1,24 @@
 [
  {
+  "date": "2026-12-05 04:11",
+  "victim": "Tester Sd",
+  "vlevel": 8,
+  "killers": [
+   [
+    "Quexx",
+    82
+   ],
+   [
+    "Tester Sd",
+    null
+   ]
+  ],
+  "tracked_killers": [
+   "Tester Sd"
+  ],
+  "owner_victim": "Quekss"
+ },
+ {
   "date": "2026-12-05 04:00",
   "victim": "Foxi",
   "vlevel": 18,
