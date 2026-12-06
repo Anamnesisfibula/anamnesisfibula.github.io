@@ -1,5 +1,35 @@
 [
  {
+  "date": "2026-12-05 19:00",
+  "victim": "Xinup Saint",
+  "vlevel": 30,
+  "killers": [
+   [
+    "Memphiz",
+    113
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Losos Saint"
+ },
+ {
+  "date": "2026-12-05 18:32",
+  "victim": "Walp",
+  "vlevel": 42,
+  "killers": [
+   [
+    "Gandalfi",
+    32
+   ],
+   [
+    "Lord-Xoroba",
+    101
+   ]
+  ],
+  "tracked_killers": [],
+  "owner_victim": "Akarat Zakarum"
+ },
+ {
   "date": "2026-12-05 14:33",
   "victim": "Big Rig",
   "vlevel": 44,
