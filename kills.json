@@ -13,6 +13,21 @@
   "owner_victim": "Losos Saint"
  },
  {
+  "date": "2026-12-05 18:56",
+  "victim": "Allin",
+  "vlevel": 18,
+  "killers": [
+   [
+    "Xinup Saint",
+    30
+   ]
+  ],
+  "tracked_killers": [
+   "Xinup Saint"
+  ],
+  "owner_victim": null
+ },
+ {
   "date": "2026-12-05 18:32",
   "victim": "Walp",
   "vlevel": 42,
